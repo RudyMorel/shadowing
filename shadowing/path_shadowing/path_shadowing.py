@@ -245,7 +245,7 @@ class PathShadowing:
         paths = self.context.select_out_context(paths)
 
         # define averaging operators
-        empirical_proba = self.init_averaging_proba(proba_name, distances[:,:,None], eta)
+        empirical_proba = self.init_averaging_proba(proba_name, distances, eta)
 
         # get prediction through weighted average on shadowing paths
         predictions = empirical_proba.avg(to_predict(paths), axis=1)
