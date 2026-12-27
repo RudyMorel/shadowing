@@ -1,2 +1,2 @@
-# other requirements are in the scatspectra package
 einops
+scatspectra @ git+https://github.com/RudyMorel/scattering_spectra@v2.0.4

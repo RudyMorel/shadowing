@@ -15,10 +15,9 @@ For a quick start, see `tutorial.ipynb`
 
 
 ## Installation 
-From a venv with python>=3.10 run the commands below to install the required packages.
+From a venv with python>=3.10 run the command below to install the package and its dependencies.
 
 ```bash
-pip install git+https://github.com/RudyMorel/scattering_spectra@v2.0.2
 pip install git+https://github.com/RudyMorel/shadowing
 ```
 
